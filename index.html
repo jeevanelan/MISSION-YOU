@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mission: You - Interactive Cybernetic Portfolio and Web Technology Application by Jeevan Elanthiraiyan">
+    <title>Mission: You | Jeevan Elanthiraiyan</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress-bar" class="scroll-progress-bar" aria-hidden="true"></div>
+
+    <!-- ======================================
+         TOP TELEMETRY & STATUS HUD (Built-in Date & DHTML Theme)
+    ======================================= -->
+    <div class="top-telemetry-hud" role="region" aria-label="System Telemetry Bar">
+        <div class="hud-left">
+            <span class="hud-indicator pulse-green"></span>
+            <span class="hud-tag" id="system-status-indicator">SYSTEM: ONLINE // TELEMETRY SYNCED</span>
+            <span class="hud-divider">|</span>
+            <span class="hud-clock-item" id="hud-date">-- --- ----</span>
+            <span class="hud-clock-item highlight" id="hud-clock">00:00:00</span>
+            <span class="hud-clock-item muted" id="hud-utc">00:00:00 UTC</span>
+        </div>
+
+        <div class="hud-right">
+            <span class="hud-uptime" id="mission-uptime">UPTIME: 00:00</span>
+            <span class="hud-divider">|</span>
+            <div class="theme-picker" aria-label="Cyber Accent Protocol">
+                <span class="theme-label">ACCENT:</span>
+                <button type="button" class="theme-btn theme-cyan active" data-theme="cyan" title="Cyan Protocol" aria-label="Cyan theme"></button>
+                <button type="button" class="theme-btn theme-emerald" data-theme="emerald" title="Emerald Protocol" aria-label="Emerald theme"></button>
+                <button type="button" class="theme-btn theme-amber" data-theme="amber" title="Amber Protocol" aria-label="Amber theme"></button>
+                <button type="button" class="theme-btn theme-crimson" data-theme="crimson" title="Crimson Protocol" aria-label="Crimson theme"></button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ======================================
+         HEADER & NAVIGATION
+    ======================================= -->
+    <header id="home">
+
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="#home" class="logo">
+                MISSION<span>:YOU</span>
+            </a>
+
+            <!-- Mobile Hamburger Toggle -->
+            <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="nav-links">
+                <a href="#profile" class="nav-item">PROFILE</a>
+                <a href="#capabilities" class="nav-item">CAPABILITIES</a>
+                <a href="#missions" class="nav-item">MISSIONS</a>
+                <a href="#data-vault" class="nav-item">DATA VAULT</a>
+                <a href="#objectives" class="nav-item">OBJECTIVES</a>
+                <a href="#contact" class="nav-item nav-cta">TRANSMIT</a>
+            </div>
+        </nav>
+
+
+        <!-- ==================================
+             HERO SECTION
+        =================================== -->
+        <section class="hero">
+            <div class="hero-content">
+                <p class="system-status">
+                    SYSTEM STATUS <span>● ONLINE</span>
+                </p>
+
+                <p class="mission-label">
+                    PERSONAL MISSION DATABASE // 001
+                </p>
+
+                <h1>
+                    MISSION:
+                    <span>YOU</span>
+                </h1>
+
+                <p class="hero-description">
+                    Every person is a work in progress. This is the interactive dossier of a Computer Science
+                    undergraduate learning, engineering systems, and pushing technological boundaries.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#profile" class="primary-button">
+                        INITIATE MISSION <span>→</span>
+                    </a>
+                    <a href="#missions" class="secondary-button">
+                        VIEW MISSIONS
+                    </a>
+                    <a href="#data-vault" class="tertiary-button">
+                        JSON TERMINAL <span>⚡</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Hero Mission Interface Graphic -->
+            <div class="mission-interface" aria-hidden="true">
+                <div class="interface-circle">
+                    <div class="circle-inner">
+                        <span>J</span>
+                    </div>
+                </div>
+
+                <div class="interface-data">
+                    <div>
+                        <span>SUBJECT</span>
+                        <strong>JEEVAN ELANTHIRAIYAN</strong>
+                    </div>
+                    <div>
+                        <span>DOMAIN</span>
+                        <strong>COMPUTER SCIENCE</strong>
+                    </div>
+                    <div>
+                        <span>STATUS</span>
+                        <strong class="active">ACTIVE</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>SCROLL TO EXPLORE</span>
+                <div></div>
+            </div>
+        </section>
+    </header>
+
+
+    <!-- ======================================
+         MAIN CONTENT AREA
+    ======================================= -->
+    <main>
+
+        <!-- ==================================
+             SECTION 01: PROFILE
+        =================================== -->
+        <section id="profile" class="content-section">
+            <div class="section-heading">
+                <span class="section-number">01</span>
+                <div>
+                    <p class="section-label">IDENTITY DATABASE</p>
+                    <h2>PROFILE</h2>
+                </div>
+            </div>
+
+            <div class="profile-layout">
+                <!-- About Panel -->
+                <article class="about-panel">
+                    <p class="panel-label">MISSION BRIEFING</p>
+                    <h3>Learning today. Building tomorrow.</h3>
+                    <p>
+                        I am a Computer Science Engineering student with an active interest in software
+                        development, artificial intelligence, cloud computing, and modern technology.
+                    </p>
+                    <p>
+                        I enjoy understanding how complex distributed systems work, solving algorithmic challenges,
+                        and turning ideas into reliable, practical digital products.
+                    </p>
+                    <p>
+                        My engineering methodology is centered on strong fundamental concepts, hands-on rapid prototyping,
+                        continuous exploration of emergent technologies, and iterative optimization.
+                    </p>
+                </article>
+
+                <!-- Subject Information Panel -->
+                <article class="subject-panel">
+                    <div class="panel-header">
+                        <span>SUBJECT INFORMATION</span>
+                        <span class="active">● ACTIVE</span>
+                    </div>
+
+                    <div class="subject-row">
+                        <span>NAME</span>
+                        <strong>JEEVAN ELANTHIRAIYAN</strong>
+                    </div>
+
+                    <div class="subject-row">
+                        <span>FIELD</span>
+                        <strong>COMPUTER SCIENCE & ENG</strong>
+                    </div>
+
+                    <div class="subject-row">
+                        <span>FOCUS</span>
+                        <strong>SOFTWARE & AI SYSTEMS</strong>
+                    </div>
+
+                    <div class="subject-row">
+                        <span>INTERESTS</span>
+                        <strong>AI • CLOUD • WEB • SYSTEMS</strong>
+                    </div>
+
+                    <div class="subject-row">
+                        <span>MISSION</span>
+                        <strong>LEARN • BUILD • EXPLORE</strong>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Areas of Interest Grid -->
+            <div class="interest-section">
+                <p class="panel-label">AREAS OF CORE INTEREST</p>
+                <div class="interest-grid">
+                    <div class="interest">
+                        <span>01</span>
+                        <h3>SOFTWARE</h3>
+                        <p>Designing, developing, and architecting resilient software systems.</p>
+                    </div>
+
+                    <div class="interest">
+                        <span>02</span>
+                        <h3>ARTIFICIAL INTELLIGENCE</h3>
+                        <p>Exploring machine learning models, neural networks, and digital twins.</p>
+                    </div>
+
+                    <div class="interest">
+                        <span>03</span>
+                        <h3>CLOUD INFRASTRUCTURE</h3>
+                        <p>Deploying modern scalable backends and distributed infrastructure.</p>
+                    </div>
+
+                    <div class="interest">
+                        <span>04</span>
+                        <h3>PROBLEM SOLVING</h3>
+                        <p>Breaking down complex constraints into logical, modular solutions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================================
+             SECTION 02: CAPABILITIES (Interactive DOM Filtering)
+        =================================== -->
+        <section id="capabilities" class="content-section dark-section">
+            <div class="section-heading">
+                <span class="section-number">02</span>
+                <div>
+                    <p class="section-label">SYSTEM ANALYSIS</p>
+                    <h2>CAPABILITIES</h2>
+                </div>
+            </div>
+
+            <p class="section-introduction">
+                The matrix below represents technical domains studied, practiced, and continuously engineered.
+                Select any operational sector to filter dynamically using JavaScript DOM routines.
+            </p>
+
+            <!-- Dynamic Filter Bar (Event Handling + Array Filter + DOM) -->
+            <div class="capability-filter-bar" role="toolbar" aria-label="Filter Capabilities">
+                <button type="button" class="filter-btn active" data-filter="all">ALL SECTORS</button>
+                <button type="button" class="filter-btn" data-filter="programming">PROGRAMMING</button>
+                <button type="button" class="filter-btn" data-filter="web">WEB DEV</button>
+                <button type="button" class="filter-btn" data-filter="ai">AI / DATA</button>
+                <button type="button" class="filter-btn" data-filter="database">DATABASES</button>
+                <button type="button" class="filter-btn" data-filter="cloud">CLOUD</button>
+                <button type="button" class="filter-btn" data-filter="tools">TOOLS</button>
+            </div>
+
+            <div class="filter-status-row">
+                <span class="filter-count-badge" id="capability-filter-count">DISPLAYING: 6 / 6 UNITS</span>
+                <span class="filter-hint">⚡ Click any card to inspect related telemetry</span>
+            </div>
+
+            <!-- Dynamic Capability Container (Injected via JS DOM Manipulation) -->
+            <div class="capability-grid" id="dynamic-capability-grid">
+                <!-- Dynamic Nodes injected by script.js -->
+            </div>
+        </section>
+
+
+        <!-- ==================================
+             SECTION 03: MISSIONS (Interactive Intel Modals)
+        =================================== -->
+        <section id="missions" class="content-section">
+            <div class="section-heading">
+                <span class="section-number">03</span>
+                <div>
+                    <p class="section-label">PROJECT ARCHIVE</p>
+                    <h2>MISSIONS</h2>
+                </div>
+            </div>
+
+            <p class="section-introduction">
+                Every project is a mission: a problem statement, engineering constraints, and an ambitious build.
+                Click on any mission card to load full technical intel via JavaScript.
+            </p>
+
+            <div class="mission-list">
+                <!-- Mission 1 -->
+                <article class="mission-card interactive-mission" data-mission-id="001" role="button" tabindex="0" aria-label="Inspect AI Digital Twin Mission">
+                    <div class="mission-number">001</div>
+                    <div class="mission-information">
+                        <div class="mission-status status-completed">COMPLETED</div>
+                        <h3>AI DIGITAL TWIN</h3>
+                        <p>
+                            An AI/ML-based digital twin concept for representing, simulating, and monitoring
+                            an electrical substation in real time.
+                        </p>
+                        <div class="tags">
+                            <span>PYTHON</span>
+                            <span>STREAMLIT</span>
+                            <span>AI / ML</span>
+                            <span>SCADA</span>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <span class="action-text">INSPECT INTEL</span>
+                        <span class="mission-arrow">↗</span>
+                    </div>
+                </article>
+
+                <!-- Mission 2 -->
+                <article class="mission-card interactive-mission" data-mission-id="002" role="button" tabindex="0" aria-label="Inspect AYAN Railway System Mission">
+                    <div class="mission-number">002</div>
+                    <div class="mission-information">
+                        <div class="mission-status status-developing">DEVELOPING</div>
+                        <h3>AYAN RAILWAY SYSTEM</h3>
+                        <p>
+                            An intelligent railway traffic management concept focused on multi-train coordination,
+                            conflict resolution, and automated routing.
+                        </p>
+                        <div class="tags">
+                            <span>SYSTEM DESIGN</span>
+                            <span>LOGIC</span>
+                            <span>PYTHON</span>
+                            <span>ALGORITHMS</span>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <span class="action-text">INSPECT INTEL</span>
+                        <span class="mission-arrow">↗</span>
+                    </div>
+                </article>
+
+                <!-- Mission 3 -->
+                <article class="mission-card interactive-mission" data-mission-id="003" role="button" tabindex="0" aria-label="Inspect Hackathon Missions">
+                    <div class="mission-number">003</div>
+                    <div class="mission-information">
+                        <div class="mission-status status-active">ACTIVE</div>
+                        <h3>HACKATHON MISSIONS</h3>
+                        <p>
+                            High-velocity problem-solving challenges that require rapid prototyping, cross-functional
+                            teamwork, and practical engineering solutions.
+                        </p>
+                        <div class="tags">
+                            <span>INNOVATION</span>
+                            <span>TEAMWORK</span>
+                            <span>PROBLEM SOLVING</span>
+                            <span>RAPID DEV</span>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <span class="action-text">INSPECT INTEL</span>
+                        <span class="mission-arrow">↗</span>
+                    </div>
+                </article>
+
+                <!-- Mission 4 -->
+                <article class="mission-card interactive-mission" data-mission-id="004" role="button" tabindex="0" aria-label="Inspect Core Systems Mastery Mission">
+                    <div class="mission-number">004</div>
+                    <div class="mission-information">
+                        <div class="mission-status status-ongoing">ONGOING</div>
+                        <h3>CORE SYSTEMS MASTERY</h3>
+                        <p>
+                            Continuously expanding deep knowledge in backend development, networking protocols,
+                            cloud computing, and low-level system design.
+                        </p>
+                        <div class="tags">
+                            <span>NETWORKING</span>
+                            <span>CLOUD</span>
+                            <span>SYSTEMS</span>
+                            <span>ARCHITECTURE</span>
+                        </div>
+                    </div>
+                    <div class="mission-action">
+                        <span class="action-text">INSPECT INTEL</span>
+                        <span class="mission-arrow">↗</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- ==================================
+             SECTION 04: DATA TERMINAL & JSON VAULT (JSON Stringify/Parse & Try-Catch)
+        =================================== -->
+        <section id="data-vault" class="content-section dark-section">
+            <div class="section-heading">
+                <span class="section-number">04</span>
+                <div>
+                    <p class="section-label">SYSTEM ARCHIVE // JSON VAULT</p>
+                    <h2>DATA TERMINAL</h2>
+                </div>
+            </div>
+
+            <p class="section-introduction">
+                Demonstrates real-time telemetry processing, <code>JSON.stringify()</code> formatting, 
+                <code>JSON.parse()</code> serialization, and structured <code>try-catch-finally</code> exception handling.
+            </p>
+
+            <!-- Real-time Telemetry Metrics HUD -->
+            <div class="telemetry-stats-grid">
+                <div class="stat-card">
+                    <span class="stat-label">SYSTEM READINESS</span>
+                    <strong class="stat-value" id="stat-readiness">--%</strong>
+                    <span class="stat-meta">Calculated via Array.reduce & Math</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">ACTIVE MISSIONS</span>
+                    <strong class="stat-value" id="stat-missions">04</strong>
+                    <span class="stat-meta">Mission Database Index</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">CAPABILITIES LOADED</span>
+                    <strong class="stat-value" id="stat-caps">06</strong>
+                    <span class="stat-meta">DOM Dynamic Nodes</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">ENCRYPTED LOGS</span>
+                    <strong class="stat-value" id="stat-logs">02</strong>
+                    <span class="stat-meta">Stored in localStorage</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-label">PAYLOAD SIZE</span>
+                    <strong class="stat-value" id="stat-payload-size">-- B</strong>
+                    <span class="stat-meta">UTF-8 Encoded JSON</span>
+                </div>
+            </div>
+
+            <!-- Cyber JSON Terminal Window -->
+            <div class="cyber-terminal-window">
+                <div class="terminal-titlebar">
+                    <div class="terminal-controls">
+                        <span class="ctrl-dot red"></span>
+                        <span class="ctrl-dot yellow"></span>
+                        <span class="ctrl-dot green"></span>
+                    </div>
+                    <span class="terminal-title">TERMINAL // TRANSMISSIONS_VAULT.JSON</span>
+                    <span class="terminal-status" id="terminal-status-log">STATUS: SYNCHRONIZED</span>
+                </div>
+
+                <div class="terminal-body">
+                    <pre><code id="json-terminal-content">// Loading JSON payload from vault...</code></pre>
+                </div>
+
+                <div class="terminal-actions">
+                    <button type="button" class="terminal-btn btn-export" id="btn-export-json">
+                        <span>⚡</span> EXPORT JSON FILE
+                    </button>
+                    <button type="button" class="terminal-btn btn-sync" id="btn-reload-json">
+                        <span>🔄</span> SYNC & PARSE (JSON.parse)
+                    </button>
+                    <button type="button" class="terminal-btn btn-exception" id="btn-test-exception">
+                        <span>⚠️</span> TEST TRY-CATCH (EXCEPTION)
+                    </button>
+                    <button type="button" class="terminal-btn btn-reset" id="btn-clear-logs">
+                        <span>🗑️</span> RESET DEFAULTS
+                    </button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ==================================
+             SECTION 05: OBJECTIVES
+        =================================== -->
+        <section id="objectives" class="content-section">
+            <div class="section-heading">
+                <span class="section-number">05</span>
+                <div>
+                    <p class="section-label">FUTURE TRAJECTORY</p>
+                    <h2>OBJECTIVES</h2>
+                </div>
+            </div>
+
+            <p class="section-introduction">
+                The mission is not a static state. It is a continuous, evolving trajectory of mastery and execution.
+            </p>
+
+            <div class="timeline">
+                <!-- 2026 -->
+                <article class="timeline-item">
+                    <div class="timeline-year">2026</div>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span>FOUNDATION</span>
+                        <h3>STRENGTHEN THE CORE</h3>
+                        <p>
+                            Deepen mastery of data structures, algorithms, object-oriented design, relational databases,
+                            operating system fundamentals, and dynamic web technologies.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2027 -->
+                <article class="timeline-item">
+                    <div class="timeline-year">2027</div>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span>EXPANSION</span>
+                        <h3>BUILD SCALABLE SYSTEMS</h3>
+                        <p>
+                            Architect robust backend systems, distributed microservices, cloud infrastructure,
+                            automated CI/CD pipelines, and practical AI/ML model deployments.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2028 -->
+                <article class="timeline-item">
+                    <div class="timeline-year">2028</div>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span>DEPLOYMENT</span>
+                        <h3>ENTER THE INDUSTRY</h3>
+                        <p>
+                            Gain impactful industry experience through software engineering internships, collaborative
+                            production systems, and real-world mission critical projects.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Future -->
+                <article class="timeline-item">
+                    <div class="timeline-year">FUTURE</div>
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span>LONG TERM</span>
+                        <h3>ENGINEER THE FUTURE</h3>
+                        <p>
+                            Pioneer intelligent technology systems that solve meaningful global challenges
+                            while committing to relentless lifelong learning.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- ==================================
+             SECTION 06: CONTACT / TRANSMISSION FORM (Form Validation & Events)
+        =================================== -->
+        <section id="contact" class="content-section dark-section">
+            <div class="section-heading">
+                <span class="section-number">06</span>
+                <div>
+                    <p class="section-label">COMMUNICATION CHANNEL</p>
+                    <h2>TRANSMIT INTEL</h2>
+                </div>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Contact Directives Info -->
+                <article class="contact-message">
+                    <p class="panel-label">ESTABLISH COMMUNICATION</p>
+                    <h3>Have a project or collaboration? Transmit a secure message.</h3>
+                    <p>
+                        Whether it is an engineering opportunity, open source collaboration, or a technical discussion,
+                        every great initiative starts with a direct transmission.
+                    </p>
+
+                    <div class="direct-channels">
+                        <div class="channel-row">
+                            <span class="channel-label">DIRECT EMAIL</span>
+                            <a href="mailto:jeevan@example.com" class="channel-value">jeevanelanthiraiyan60@example.com</a>
+                        </div>
+                        <div class="channel-row">
+                            <span class="channel-label">LOCATION BASE</span>
+                            <span class="channel-value">Tamil Nadu, India</span>
+                        </div>
+                        <div class="channel-row">
+                            <span class="channel-label">STATUS</span>
+                            <span class="channel-value active-text">● AVAILABLE FOR MISSIONS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Interactive Form with Strict Client-side Validation -->
+                <article class="contact-form-panel">
+                    <div class="form-header-bar">
+                        <span>TRANSMISSION TERMINAL</span>
+                        <span class="encryption-tag">🔒 TLS / CLIENT VALIDATED</span>
+                    </div>
+
+                    <form id="transmission-form" novalidate>
+                        <!-- Agent Name -->
+                        <div class="form-group">
+                            <label for="contact-name">OPERATIVE / SENDER NAME <span class="req">*</span></label>
+                            <input type="text" id="contact-name" name="name" class="form-input live-validate" 
+                                   placeholder="e.g. Alex Mercer" data-validate="name" autocomplete="name" required>
+                            <span class="field-error-msg" id="contact-name-error"></span>
+                        </div>
+
+                        <!-- Email Address -->
+                        <div class="form-group">
+                            <label for="contact-email">COMMUNICATIONS EMAIL <span class="req">*</span></label>
+                            <input type="email" id="contact-email" name="email" class="form-input live-validate" 
+                                   placeholder="e.g. alex@starfleet.org" data-validate="email" autocomplete="email" required>
+                            <span class="field-error-msg" id="contact-email-error"></span>
+                        </div>
+
+                        <!-- Mission Directive / Category -->
+                        <div class="form-group">
+                            <label for="contact-directive">MISSION DIRECTIVE <span class="req">*</span></label>
+                            <select id="contact-directive" name="directive" class="form-select" data-validate="directive" required>
+                                <option value="">-- SELECT DIRECTIVE --</option>
+                                <option value="Project Collaboration">Project Collaboration</option>
+                                <option value="Technical Feedback">Technical Feedback / Review</option>
+                                <option value="Hackathon Invite">Hackathon / Sprint Invite</option>
+                                <option value="Internship / Hiring">Internship / Opportunity</option>
+                                <option value="General Inquiry">General Communications</option>
+                            </select>
+                            <span class="field-error-msg" id="contact-directive-error"></span>
+                        </div>
+
+                        <!-- Priority Selector -->
+                        <div class="form-group">
+                            <label class="group-label">TRANSMISSION PRIORITY</label>
+                            <div class="priority-radio-group">
+                                <label class="radio-card">
+                                    <input type="radio" name="priority" value="ROUTINE" checked>
+                                    <span class="radio-custom"></span>
+                                    <span>ROUTINE</span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="priority" value="PRIORITY">
+                                    <span class="radio-custom"></span>
+                                    <span>PRIORITY</span>
+                                </label>
+                                <label class="radio-card">
+                                    <input type="radio" name="priority" value="CRITICAL">
+                                    <span class="radio-custom"></span>
+                                    <span>CRITICAL</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Message Content -->
+                        <div class="form-group">
+                            <div class="label-with-counter">
+                                <label for="contact-message">TRANSMISSION CONTENT <span class="req">*</span></label>
+                                <span class="char-counter" id="message-char-count">0 / 500</span>
+                            </div>
+                            <textarea id="contact-message" name="message" class="form-textarea" rows="4" 
+                                      placeholder="Provide transmission details, specifications, or inquiry..." 
+                                      data-validate="message" maxlength="500" required></textarea>
+                            <span class="field-error-msg" id="contact-message-error"></span>
+                        </div>
+
+                        <!-- Math Captcha Clearance (Built-in Math Object) -->
+                        <div class="form-group captcha-group">
+                            <div class="captcha-header">
+                                <label for="contact-captcha" id="captcha-challenge-text">SECURITY CLEARANCE: Solve ...</label>
+                                <button type="button" class="btn-refresh-icon" id="btn-refresh-captcha" title="Regenerate Security Calculation" aria-label="Refresh Security Math Captcha">🔄</button>
+                            </div>
+                            <input type="number" id="contact-captcha" name="captcha" class="form-input live-validate" 
+                                   placeholder="Enter calculated integer answer" data-validate="captcha" required>
+                            <span class="field-error-msg" id="contact-captcha-error"></span>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="submit-button" id="btn-submit-transmission">
+                            <span>ENCRYPT & TRANSMIT INTEL</span>
+                            <span class="btn-glow-arrow">⚡</span>
+                        </button>
+                    </form>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- ======================================
+         MISSION INTEL MODAL DRAWER (DHTML)
+    ======================================= -->
+    <div id="mission-intel-modal" class="cyber-modal-overlay" role="dialog" aria-modal="true" aria-label="Mission Intelligence Specifications">
+        <div class="cyber-modal-container">
+            <button type="button" class="modal-close-btn" id="btn-close-modal" aria-label="Close modal window">✕</button>
+            <div class="modal-intel-body" id="modal-intel-body">
+                <!-- Dynamically injected by script.js -->
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ======================================
+         TOAST NOTIFICATION HUD CONTAINER
+    ======================================= -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+
+    <!-- ======================================
+         FOOTER
+    ======================================= -->
+    <footer>
+        <div class="footer-logo">
+            MISSION<span>:YOU</span>
+        </div>
+
+        <p class="footer-status">
+            MISSION STATUS: <strong>ACTIVE</strong> | ASSIGNMENT 2: <strong>JS FULL SUITE OPERATIONAL</strong>
+        </p>
+
+        <p class="copyright">
+            © 2026 Jeevan Elanthiraiyan | Web Technology Assignment 2 | 
+            <span>Built with Vanilla HTML5, CSS3 & Modern JavaScript</span>
+        </p>
+    </footer>
+
+
+    <!-- ======================================
+         JAVASCRIPT CONTROLLER
+    ======================================= -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
